@@ -51,8 +51,26 @@ h1 {
 }
 
 .section-two-text,
-.section-three-text {
+.section-three-text,
+.section-four-text,
+button {
     font-family: Orbitron, sans-serif;
+}
+
+#section-four {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.section-four-text {
+    color: #f2f2f2;
+}
+
+button {
+    background-color: #f2f2f2;
+    color: #0d0d0d;
 }
 
 @media (max-width: 460px) {
@@ -63,11 +81,28 @@ h1 {
     }
 
     #section-two,
-    #section-three {
+    #section-three,
+    #section-four {
         padding: 10px 25px 10px 25px;
     }
 
     h2 {
         margin-bottom: 25px;
     }
+
+    #section-four {
+        background-image: url(SVJ.jpg);
+        background-size: cover;
+    }
+
+    .section-four-text {
+        font-size: 200%;
+    }
+
+    button {
+        height: 60px;
+        width: 125px;
+        border-radius: 5px;
+    }
+
 }
