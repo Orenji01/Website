@@ -18,6 +18,11 @@ body {
     justify-content: center;
 }
 
+#logo {
+    width: 60px;
+    height: 60px;
+}
+
 #section-one {
     height: 500px;
     background-color: #595959;
@@ -87,6 +92,7 @@ button {
         background-image: url(rs6-mobile.jpg);
         background-size: 100%;
         background-repeat: no-repeat;
+        background-position: center;
     }
 
     #section-two,
@@ -114,6 +120,72 @@ button {
         width: 125px;
         border-radius: 5px;
         margin-bottom: 25px;
+    }
+
+}
+
+@media (min-width: 461px) and (max-width: 760px) {
+    #header {
+        height: 75px;
+    }
+
+    #logo {
+        height: 90px;
+        width: 90px;
+    }
+
+    #section-one {
+        background-image: url(rs6-mobile.jpg);
+        background-size: cover;
+        background-position: center;
+        height: 600px;
+    }
+
+    .section-two-text {
+        font-size: 150%;
+    }
+
+    #section-two>h2 {
+        font-size: 250%;
+        margin-bottom: 40px;
+    }
+
+    .section-three-text {
+        font-size: 150%;
+    }
+
+    #section-three>h2 {
+        font-size: 250%;
+        margin-bottom: 60px;
+    }
+
+    h1 {
+        font-size: 400%;
+    }
+
+    #section-two,
+    #section-three,
+    #section-four,
+    #footer {
+        padding: 20px 35px 20px 35px;
+    }
+
+    #section-four {
+        background-image: url(SVJ.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .section-four-text {
+        font-size: 250%;
+    }
+
+    button {
+        height: 90px;
+        width: 187.5px;
+        border-radius: 7.5px;
+        margin-bottom: 25px;
+        font-size: 125%;
     }
 
 }
