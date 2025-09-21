@@ -117,7 +117,8 @@ button {
     color: #0d0d0d;
 }
 
-#about {
+#about,
+#pics {
     background-color: #f2f2f2;
 }
 
@@ -135,7 +136,8 @@ li {
     #header,
     #car-info,
     #about,
-    #equipment {
+    #equipment,
+    #pics {
         padding-left: 15px;
         padding-right: 15px;
     }
@@ -189,13 +191,19 @@ li {
     }
 
     #about,
-    #equipment {
+    #equipment,
+    #pics {
         padding-top: 20px;
         padding-bottom: 20px;
     }
 
     li {
         padding-bottom: 5px;
+    }
+
+    .gt3-pics {
+        height: 250px;
+        padding-bottom: 10px;
     }
 }
 
