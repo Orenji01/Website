@@ -90,9 +90,16 @@ button {
     background-color: #0d0d0d;
 }
 
-#main-title-car {
-    color: #f2f2f2;
+#main-title-car,
+#about>h2 {
     margin-top: 0px;
+}
+
+#main-title-car,
+.white-color,
+#price {
+    color: #f2f2f2;
+
 }
 
 #basic-info {
@@ -105,18 +112,19 @@ button {
     color: #a6a6a6;
 }
 
-.white-color {
-    color: #f2f2f2;
+.about-text {
+    color: #0d0d0d;
 }
 
-#price {
-    color: #f2f2f2;
+#about {
+    background-color: #f2f2f2;
 }
 
 @media (max-width: 460px) {
 
     #header,
-    #car-info {
+    #car-info,
+    #about {
         padding-left: 15px;
         padding-right: 15px;
     }
@@ -167,6 +175,11 @@ button {
 
     #car-info {
         padding-top: 15px;
+    }
+
+    #about {
+        padding-top: 20px;
+        padding-bottom: 20px;
     }
 }
 
