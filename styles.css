@@ -149,8 +149,8 @@ button {
     #section-one {
         background-image: url(rs6-mobile.jpg);
         background-size: cover;
-        background-repeat: no-repeat;
         background-position: center;
+        background-color: #0d0d0d;
         height: 400px;
     }
 
@@ -170,6 +170,7 @@ button {
         background-image: url(SVJ.jpg);
         background-size: cover;
         background-position: center;
+        background-color: #0d0d0d;
         height: 500px;
     }
 
@@ -188,7 +189,7 @@ button {
         height: 250px;
     }
 
-    img {
+    #main-image {
         height: 100%;
         width: 100%;
         object-fit: cover;
@@ -232,6 +233,7 @@ button {
         background-image: url(rs6-mobile.jpg);
         background-size: cover;
         background-position: center;
+        background-color: #0d0d0d;
         height: 600px;
     }
 
@@ -273,6 +275,7 @@ button {
         background-image: url(SVJ.jpg);
         background-size: cover;
         background-position: center;
+        background-color: #0d0d0d;
         height: 600px;
     }
 
@@ -292,21 +295,10 @@ button {
         height: 400px;
     }
 
-    img {
+    #main-image {
         height: 100%;
         width: 100%;
         object-fit: cover;
-    }
-
-    #car-info {
-        padding-top: 15px;
-    }
-
-    #about,
-    #equipment,
-    #pics {
-        padding-top: 20px;
-        padding-bottom: 20px;
     }
 
     li {
@@ -326,6 +318,7 @@ button {
         background-size: cover;
         background-repeat: no-repeat;
         background-position: center;
+        background-color: #0d0d0d;
         height: 650px;
     }
 
@@ -378,6 +371,7 @@ button {
         background-image: url(SVJ.jpg);
         background-size: cover;
         background-position: center;
+        background-color: #0d0d0d;
         height: 650px;
     }
 
@@ -397,18 +391,10 @@ button {
         height: 550px;
     }
 
-    img {
+    #main-image {
         height: 100%;
         width: 100%;
         object-fit: cover;
-    }
-
-    #about,
-    #equipment,
-    #pics,
-    #car-info {
-        padding-top: 30px;
-        padding-bottom: 30px;
     }
 
     li {
