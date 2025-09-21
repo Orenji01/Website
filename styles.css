@@ -91,7 +91,8 @@ button {
 }
 
 #main-title-car,
-#about>h2 {
+#about>h2,
+.equipment-text {
     margin-top: 0px;
 }
 
@@ -120,11 +121,21 @@ button {
     background-color: #f2f2f2;
 }
 
+#equipment {
+    background-color: #0d0d0d;
+}
+
+.equipment-text,
+li {
+    color: #f2f2f2;
+}
+
 @media (max-width: 460px) {
 
     #header,
     #car-info,
-    #about {
+    #about,
+    #equipment {
         padding-left: 15px;
         padding-right: 15px;
     }
@@ -177,9 +188,14 @@ button {
         padding-top: 15px;
     }
 
-    #about {
+    #about,
+    #equipment {
         padding-top: 20px;
         padding-bottom: 20px;
+    }
+
+    li {
+        padding-bottom: 5px;
     }
 }
 
