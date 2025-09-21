@@ -11,8 +11,6 @@ body {
 
 
 #header {
-    height: 50px;
-    width: auto;
     background-color: #262626;
     display: flex;
     align-items: center;
@@ -27,18 +25,12 @@ a:hover {
     color: #a6a6a6;
 }
 
-#logo {
-    width: 60px;
-    height: 60px;
-}
-
 a {
     color: #f2f2f2;
 
 }
 
 #section-one {
-    height: 500px;
     background-color: #595959;
     display: flex;
     align-items: flex-end;
@@ -46,8 +38,6 @@ a {
 
 #main-title-home {
     color: #f2f2f2;
-    font-size: 300%;
-    margin-left: 25px;
 
 }
 
@@ -60,7 +50,6 @@ a {
 }
 
 #section-three {
-    height: auto;
     background: #F2F2F2;
     background: linear-gradient(135deg, rgba(242, 242, 242, 1) 75%, rgba(166, 166, 166, 1) 100%);
 }
@@ -70,7 +59,6 @@ a {
 }
 
 #section-four {
-    height: 500px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -86,7 +74,6 @@ button {
 }
 
 #footer {
-    height: 150px;
     background-color: #0d0d0d;
 }
 
@@ -144,40 +131,46 @@ li {
     font-family: sans-serif;
 }
 
-
+button {
+    font-family: Orbitron, sans-serif;
+}
 
 @media (max-width: 460px) {
+    #logo {
+        width: 60px;
+        height: 60px;
+    }
 
-    #header,
-    #car-info,
-    #about,
-    #equipment,
-    #pics {
+    #header {
         padding-left: 15px;
         padding-right: 15px;
     }
 
     #section-one {
         background-image: url(rs6-mobile.jpg);
-        background-size: 100%;
+        background-size: cover;
         background-repeat: no-repeat;
         background-position: center;
+        height: 400px;
     }
 
+    #car-info,
+    #about,
+    #equipment,
+    #pics,
+    #section-one,
     #section-two,
     #section-three,
     #section-four,
     #footer {
-        padding: 10px 25px 10px 25px;
-    }
-
-    h2 {
-        margin-bottom: 25px;
+        padding: 15px 25px 15px 25px;
     }
 
     #section-four {
         background-image: url(SVJ.jpg);
         background-size: cover;
+        background-position: center;
+        height: 500px;
     }
 
     .section-four-text {
@@ -224,17 +217,10 @@ li {
 
 @media (min-width: 461px) and (max-width: 760px) {
 
-    #header,
-    #car-info,
-    #about,
-    #equipment,
-    #pics {
-        padding-left: 20px;
-        padding-right: 20px;
-    }
-
     #header {
         height: 75px;
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     #logo {
@@ -250,11 +236,11 @@ li {
     }
 
     .section-two-text {
-        font-size: 150%;
+        font-size: 110%;
     }
 
     #section-two>h2 {
-        font-size: 250%;
+        font-size: 200%;
         margin-bottom: 40px;
     }
 
@@ -263,14 +249,19 @@ li {
     }
 
     #section-three>h2 {
-        font-size: 250%;
+        font-size: 200%;
         margin-bottom: 60px;
     }
 
     #main-title-home {
-        font-size: 400%;
+        font-size: 300%;
     }
 
+    #car-info,
+    #about,
+    #equipment,
+    #pics,
+    #section-one,
     #section-two,
     #section-three,
     #section-four,
@@ -282,6 +273,7 @@ li {
         background-image: url(SVJ.jpg);
         background-size: cover;
         background-position: center;
+        height: 600px;
     }
 
     .section-four-text {
@@ -329,15 +321,6 @@ li {
 
 @media (min-width: 761px) and (max-width: 980px) {
 
-    #header,
-    #car-info,
-    #about,
-    #equipment,
-    #pics {
-        padding-left: 30px;
-        padding-right: 30px;
-    }
-
     #section-one {
         background-image: url(rs6-rs7.jpg);
         background-size: cover;
@@ -348,6 +331,8 @@ li {
 
     #header {
         height: 75px;
+        padding-left: 30px;
+        padding-right: 30px;
     }
 
     #logo {
@@ -355,12 +340,17 @@ li {
         width: 90px;
     }
 
+    #main-title-home {
+        margin-left: 30px;
+        font-size: 350%;
+    }
+
     .section-two-text {
-        font-size: 150%;
+        font-size: 110%;
     }
 
     #section-two>h2 {
-        font-size: 250%;
+        font-size: 200%;
         margin-bottom: 40px;
     }
 
@@ -369,25 +359,26 @@ li {
     }
 
     #section-three>h2 {
-        font-size: 250%;
+        font-size: 200%;
         margin-bottom: 60px;
     }
 
-    #main-title-home {
-        font-size: 400%;
-    }
-
+    #car-info,
+    #about,
+    #equipment,
+    #pics,
     #section-two,
     #section-three,
     #section-four,
     #footer {
-        padding: 20px 35px 20px 35px;
+        padding: 30px 35px 30px 35px;
     }
 
     #section-four {
         background-image: url(SVJ.jpg);
         background-size: cover;
         background-position: center;
+        height: 650px;
     }
 
     .section-four-text {
@@ -411,8 +402,6 @@ li {
         width: 100%;
         object-fit: cover;
     }
-
-
 
     #about,
     #equipment,
