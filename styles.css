@@ -320,9 +320,14 @@ li {
 }
 
 @media (min-width: 761px) and (max-width: 980px) {
-    #header {
-        padding-left: 35px;
-        padding-right: 35px;
+
+    #header,
+    #car-info,
+    #about,
+    #equipment,
+    #pics {
+        padding-left: 30px;
+        padding-right: 30px;
     }
 
     #section-one {
@@ -360,7 +365,7 @@ li {
         margin-bottom: 60px;
     }
 
-    h1 {
+    #main-title-home {
         font-size: 400%;
     }
 
@@ -389,4 +394,32 @@ li {
         font-size: 125%;
     }
 
+    #car-image {
+        height: 550px;
+    }
+
+    img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+
+
+    #about,
+    #equipment,
+    #pics,
+    #car-info {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    li {
+        padding-bottom: 5px;
+    }
+
+    .gt3-pics {
+        height: 500px;
+        padding-bottom: 30px;
+    }
 }
