@@ -311,7 +311,7 @@ button {
     }
 }
 
-@media (min-width: 761px) and (max-width: 980px) {
+@media (min-width: 761px) {
 
     #section-one {
         background-image: url(rs6-rs7.jpg);
@@ -404,5 +404,54 @@ button {
     .gt3-pics {
         height: 500px;
         padding-bottom: 30px;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (min-width: 1000px) {
+    /* #pics {
+        display: flex;
+    } */
+
+    #top-section {
+        display: flex;
+    }
+
+    #bottom-section {
+        display: flex;
+    }
+
+    #second-gt3-pic {
+        margin-left: 20px;
+    }
+
+    #fourth-gt3-pic {
+        margin-left: 20px;
+    }
+
+    #bottom-section>.gt3-pics {
+        padding-bottom: 0px;
+    }
+
+    #car-image {
+        height: 650px;
+    }
+
+    #side-by-side {
+        display: flex;
+    }
+
+    #about {
+        width: 50%;
+        border-bottom-style: solid;
+    }
+
+    #equipment {
+        width: 50%;
+    }
+
+    #equipment>ul {
+        margin-top: 60px;
     }
 }
